@@ -1,0 +1,20 @@
+# Archivos de Python y entorno
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+
+# Streamlit
+.streamlit/
+
+# Logs y bases de datos
+*.log
+# basadasdedatosprueba.sql lo incluiremos si quieres, pero usualmente se ignoran si son grandes o privadas.
+# Por ahora lo dejaré fuera de la ignorancia para que tengas una copia.
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
